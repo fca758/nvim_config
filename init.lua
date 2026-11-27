@@ -10,7 +10,11 @@ require("initplugin")
 -- Colores de la terminal
 require("colors")
 
+-- LSP
 require("lsp")
+
+-- Config del explorer de la izquierda con <l>F
+require("explorer")
 
 -- Compilar, ejecutar y limpiar proyectos C/C++
 require("build")

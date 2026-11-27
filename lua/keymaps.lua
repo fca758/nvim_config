@@ -19,3 +19,5 @@ map("n", "<leader>ll", function()
     vim.fn.system(string.format('tmux send-keys -t "%s" "%s"', tmux_pane, safe_cmd))
     vim.notify("Compilando LaTeX en Tmux...", vim.log.levels.INFO)
 end, { desc = "Enviar pdflatex al panel Tmux superior" })
+
+map("n", "<leader>F", ":Lexplore<CR>")

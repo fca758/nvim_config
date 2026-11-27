@@ -3,6 +3,8 @@ vim.g.maplocalleader = " "
 
 local opt = vim.opt
 
+vim.o.syntax = "enable"
+
 opt.termguicolors = true
 opt.number = true
 opt.relativenumber = true
@@ -24,8 +26,12 @@ opt.smartcase = true
 opt.splitright = true
 opt.splitbelow = true
 
+opt.backup = false
+opt.writebackup = false
+opt.swapfile = false
+opt.autoread = true
+opt.autowrite = false
+
 vim.cmd("filetype plugin indent on")
-vim.cmd("syntax enable")
-vim.cmd("set nowrap")
 
 vim.g.netrw_no_maps = 1
